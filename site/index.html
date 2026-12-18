@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daksh Dhawan — DevOps &amp; Cloud Engineering Intern. AWS, Linux, Docker, Kubernetes, Go, and CI/CD automation." />
+  <meta name="author" content="Daksh Dhawan" />
+  <meta property="og:title" content="Daksh Dhawan | DevOps &amp; Cloud Engineering" />
+  <meta property="og:description" content="Third-year B.Tech ECE student specializing in AWS cloud administration, Docker, Kubernetes, Go observability, and CI/CD automation." />
+  <meta property="og:type" content="website" />
+  <title>Daksh Dhawan — DevOps &amp; Cloud Engineering</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Daksh Dhawan Home">
+        <span class="brand-mark" aria-hidden="true">DD</span>
+        <span class="brand-text">daksh<span class="accent">.cloud</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm" href="Daksh_Dhawan_Resume.pdf" download="Daksh_Dhawan_Resume.pdf">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Resume PDF</span>
+        </a>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Seeking DevOps, Cloud &amp; SRE Internships</span>
+          </div>
+
+          <h1 class="hero-title">Daksh Dhawan</h1>
+          <p class="hero-subtitle">DevOps &amp; Cloud Engineering Intern</p>
+
+          <p class="hero-summary">
+            Third-year B.Tech Electronics &amp; Computer Engineering student (Class of 2028) with hands-on
+            experience in AWS cloud administration, Linux, Docker, Kubernetes, Go, and CI/CD automation.
+            Completed an AWS Cloud Internship at ThinkNEXT Technologies and built automated deployment
+            pipelines, Linux system monitoring tools, and a containerized Go observability dashboard.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Ambala, Mohali, India
+            </span>
+            <a class="meta-item" href="mailto:dhawandaksh497@gmail.com">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              dhawandaksh497@gmail.com
+            </a>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="Daksh_Dhawan_Resume.pdf" download="Daksh_Dhawan_Resume.pdf">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+            <button class="btn btn-secondary" id="copyEmailBtn" type="button" data-email="dhawandaksh497@gmail.com">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              Copy Email
+            </button>
+            <a class="btn btn-ghost" href="https://github.com/daksh-dhawan-an" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              GitHub
+            </a>
+            <a class="btn btn-ghost" href="https://linkedin.com/in/daksh-dhawan" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <aside class="terminal-card" aria-label="Infrastructure profile summary">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot amber"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">daksh@cloud: ~/resume</span>
+          </div>
+          <div class="terminal-body">
+            <div class="cmd-line"><span class="prompt">$</span> cat profile.yaml</div>
+            <pre class="yaml-block"><code><span class="k">name</span>: <span class="s">"Daksh Dhawan"</span>
+<span class="k">role</span>: <span class="s">"DevOps &amp; Cloud Engineer"</span>
+<span class="k">education</span>: <span class="s">"B.Tech ECE (2024–2028)"</span>
+<span class="k">focus</span>:
+  - <span class="s">"AWS (EC2, S3, IAM, VPC, CloudFront)"</span>
+  - <span class="s">"Docker, Kubernetes &amp; Helm"</span>
+  - <span class="s">"Go, C++, Bash &amp; CI/CD"</span>
+  - <span class="s">"Prometheus, Grafana &amp; Terraform"</span>
+<span class="k">hosting</span>: <span class="s">"Amazon S3 · ap-southeast-2"</span>
+<span class="k">status</span>: <span class="ok">"open_to_internships"</span></code></pre>
+            <div class="metrics-strip">
+              <div class="metric">
+                <span class="metric-val">6+</span>
+                <span class="metric-lbl">AWS Services</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">3</span>
+                <span class="metric-lbl">Core Projects</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">2028</span>
+                <span class="metric-lbl">B.Tech Class</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">01 / Technical Skills</p>
+            <h2 class="section-title">Stack &amp; Tooling</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter skills by category">
+            <button class="filter-chip active" type="button" data-filter="all">All</button>
+            <button class="filter-chip" type="button" data-filter="cloud">Cloud</button>
+            <button class="filter-chip" type="button" data-filter="containers">Containers</button>
+            <button class="filter-chip" type="button" data-filter="cicd">CI/CD</button>
+            <button class="filter-chip" type="button" data-filter="monitoring">Monitoring &amp; IaC</button>
+            <button class="filter-chip" type="button" data-filter="programming">Code</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal" data-category="cloud">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3>Cloud &amp; Infrastructure</h3>
+            <div class="tag-list">
+              <span class="tag">AWS EC2</span>
+              <span class="tag">AWS S3</span>
+              <span class="tag">AWS IAM</span>
+              <span class="tag">AWS VPC</span>
+              <span class="tag">AWS CodeBuild</span>
+              <span class="tag">CloudFront</span>
+              <span class="tag">Linux (Ubuntu, Debian)</span>
+              <span class="tag">Computer Networking</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="containers">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3>Containers &amp; Orchestration</h3>
+            <div class="tag-list">
+              <span class="tag">Docker (Multi-Stage)</span>
+              <span class="tag">Distroless Builds</span>
+              <span class="tag">Kubernetes Deployments</span>
+              <span class="tag">Services &amp; Ingress</span>
+              <span class="tag">HPA</span>
+              <span class="tag">Helm</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="cicd">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                <line x1="6" y1="9" x2="6" y2="21"></line>
+              </svg>
+            </div>
+            <h3>CI/CD &amp; Version Control</h3>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Jenkins</span>
+              <span class="tag">Automated CI/CD Pipelines</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="monitoring">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Monitoring, Security &amp; IaC</h3>
+            <div class="tag-list">
+              <span class="tag">Prometheus</span>
+              <span class="tag">Grafana</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">SSE Telemetry</span>
+              <span class="tag">Health Probes</span>
+              <span class="tag">Non-Root Container Hardening</span>
+            </div>
+          </article>
+
+          <article class="card skill-card skill-card-wide reveal" data-category="programming">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Programming &amp; Scripting</h3>
+            <div class="tag-list">
+              <span class="tag">Go (net/http, html/template)</span>
+              <span class="tag">C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">Bash / Shell Scripting</span>
+              <span class="tag">C (basics)</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">OOP</span>
+              <span class="tag">DSA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">02 / Experience</p>
+            <h2 class="section-title">Work &amp; Internship</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-card reveal">
+            <div class="timeline-head">
+              <div>
+                <h3>AWS Cloud Intern</h3>
+                <p class="org">ThinkNEXT Technologies Private Limited · <span class="muted">Mohali, Punjab, India</span></p>
+              </div>
+              <span class="date-badge">June 2026 (1 Month)</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Completed hands-on AWS cloud administration training across core compute, storage, VPC networking, and IAM security services.</li>
+              <li>Provisioned and configured Amazon EC2 instances, Amazon S3 buckets, IAM roles/policies, and CloudFront CDN distributions.</li>
+              <li>Diagnosed and resolved cloud deployment and server configuration issues using Linux administration and networking fundamentals.</li>
+            </ul>
+            <div class="tag-list tag-list-subtle">
+              <span class="tag-subtle">Amazon EC2</span>
+              <span class="tag-subtle">Amazon S3</span>
+              <span class="tag-subtle">IAM</span>
+              <span class="tag-subtle">VPC</span>
+              <span class="tag-subtle">CloudFront</span>
+              <span class="tag-subtle">Linux</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">03 / Projects</p>
+            <h2 class="section-title">Selected Engineering Work</h2>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card project-featured reveal">
+            <div class="project-top">
+              <div>
+                <span class="project-kicker">Featured · Observability &amp; Kubernetes</span>
+                <h3>Live DevOps Portfolio &amp; Real-Time Infra Dashboard</h3>
+              </div>
+              <a class="repo-link" href="https://github.com/daksh-dhawan-an/devops-practice" target="_blank" rel="noopener noreferrer" aria-label="View devops-practice repository on GitHub">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+                <span>Source</span>
+              </a>
+            </div>
+
+            <ul class="bullet-list">
+              <li>Engineered a production-structured Go (<code>net/http</code>, <code>html/template</code>) service exposing 9 HTTP/SSE routes, 128-sample P95 latency tracking, a 20-entry access-log ring buffer, <code>/healthz</code>, <code>/readyz</code>, and Prometheus <code>/metrics</code>.</li>
+              <li>Packaged into a 2-stage <code>distroless/static-debian12:nonroot</code> (UID 65532) Docker image with strict CSP headers, graceful SIGTERM draining, and 10 Go unit tests across 3 packages.</li>
+              <li>Authored 5 Kubernetes manifests (Deployment, ConfigMap, Service, NGINX Ingress, 2–6 replica HPA at 70% CPU), a 6-template Helm chart, and a 3-job GitHub Actions CI/CD workflow.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag">Go</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Helm</span>
+              <span class="tag">Prometheus</span>
+              <span class="tag">GitHub Actions</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <div>
+                <span class="project-kicker">Cloud Automation</span>
+                <h3>Automated Static Website Hosting CI/CD Pipeline</h3>
+              </div>
+            </div>
+
+            <ul class="bullet-list">
+              <li>Architected an automated CI/CD pipeline integrating GitHub with AWS CodeBuild, Amazon S3, and CloudFront for zero-manual static website deployments.</li>
+              <li>Standardized GitHub branching workflows and commit conventions in a Linux environment to trigger repeatable build-and-sync releases.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag">AWS</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">CodeBuild</span>
+              <span class="tag">S3</span>
+              <span class="tag">CloudFront</span>
+              <span class="tag">Linux</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <div>
+                <span class="project-kicker">Systems &amp; CLI</span>
+                <h3>Linux System Resource Monitor</h3>
+              </div>
+            </div>
+
+            <ul class="bullet-list">
+              <li>Built a lightweight CLI monitoring tool in C++ and Bash to track real-time Linux CPU, memory, and process utilization.</li>
+              <li>Parsed live kernel and process metrics directly from Linux <code>/proc</code> system files to accelerate server diagnostics.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">Bash Scripting</span>
+              <span class="tag">Linux</span>
+              <span class="tag">/proc</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievements -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="two-col">
+          <div>
+            <div class="section-header">
+              <div>
+                <p class="section-eyebrow">04 / Education</p>
+                <h2 class="section-title">Academic Background</h2>
+              </div>
+            </div>
+
+            <div class="stack-list">
+              <article class="card compact-card reveal">
+                <div class="compact-head">
+                  <h3>B.Tech in Electronics &amp; Computer Engineering</h3>
+                  <span class="date-badge">2024 – 2028</span>
+                </div>
+                <p class="muted">Chandigarh Group of Colleges (CGC), Landran</p>
+              </article>
+
+              <article class="card compact-card reveal">
+                <div class="compact-head">
+                  <h3>Intermediate (CBSE)</h3>
+                  <span class="date-badge">2024</span>
+                </div>
+                <p class="muted">P.K.R. Jain Public School, Ambala · <strong>65%</strong></p>
+              </article>
+
+              <article class="card compact-card reveal">
+                <div class="compact-head">
+                  <h3>Matriculation (CBSE)</h3>
+                  <span class="date-badge">2022</span>
+                </div>
+                <p class="muted">P.K.R. Jain Public School, Ambala · <strong>75%</strong></p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-header">
+              <div>
+                <p class="section-eyebrow">05 / Achievements</p>
+                <h2 class="section-title">Leadership &amp; Hackathons</h2>
+              </div>
+            </div>
+
+            <div class="stack-list">
+              <article class="card compact-card reveal">
+                <div class="compact-head">
+                  <h3>Eureka 2026</h3>
+                  <span class="award-badge">2nd Prize</span>
+                </div>
+                <p class="muted">Contributed to building <strong>Kira</strong>, a women's safety application.</p>
+              </article>
+
+              <article class="card compact-card reveal">
+                <div class="compact-head">
+                  <h3>Smart India Hackathon (SIH) 2025</h3>
+                  <span class="award-badge">Team Leader</span>
+                </div>
+                <p class="muted">Led a 6-member team developing <strong>Vanboli</strong> (tribal language software), advancing to Round 3.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">06 / Certifications</p>
+            <h2 class="section-title">Credentials &amp; Training</h2>
+          </div>
+        </div>
+
+        <div class="certs-grid">
+          <article class="card cert-card reveal">
+            <span class="cert-year">2025 – 2026</span>
+            <h3>AWS Academy Graduate &amp; Security</h3>
+            <p class="muted">Cloud Operations (Training Badge, 2025) &amp; AWS Cloud Security Certificate (2026)</p>
+          </article>
+
+          <article class="card cert-card reveal">
+            <span class="cert-year">DevOps</span>
+            <h3>DevOps Foundations &amp; DevSecOps</h3>
+            <p class="muted">DevOps Foundations &amp; DevOps Foundations: DevSecOps</p>
+          </article>
+
+          <article class="card cert-card reveal">
+            <span class="cert-year">2026</span>
+            <h3>Git, GitHub &amp; Linux</h3>
+            <p class="muted">Git &amp; GitHub Complete / Practical GitHub Project Management (2026) &amp; Linux for Beginners (2026)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-cta">
+      <div class="container">
+        <div class="card cta-card reveal">
+          <div>
+            <p class="section-eyebrow">Get in Touch</p>
+            <h2>Interested in working together?</h2>
+            <p class="muted">I'm actively looking for DevOps, Cloud Engineering, and SRE internship opportunities. Feel free to reach out via email, LinkedIn, or GitHub.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="mailto:dhawandaksh497@gmail.com">Email Me</a>
+            <a class="btn btn-secondary" href="Daksh_Dhawan_Resume.pdf" download="Daksh_Dhawan_Resume.pdf">Download PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Daksh Dhawan · Hosted as a static website on <strong>Amazon S3</strong> (<code>ap-southeast-2</code>)</p>
+      <div class="footer-links">
+        <a href="mailto:dhawandaksh497@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/daksh-dhawan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/daksh-dhawan-an" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Daksh Dhawan - Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm 13mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      color: #111827;
+      font-size: 8.95pt;
+      line-height: 1.32;
+    }
+    h1 {
+      margin: 0;
+      font-size: 20pt;
+      letter-spacing: 0.02em;
+      color: #0f172a;
+      font-weight: 800;
+    }
+    .role {
+      margin: 1px 0 4px;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #1d4ed8;
+    }
+    .contact {
+      font-size: 8.6pt;
+      color: #374151;
+      margin-bottom: 10px;
+    }
+    .contact a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+    .sep {
+      margin: 0 5px;
+      color: #9ca3af;
+    }
+    section {
+      margin-top: 7.5px;
+    }
+    h2 {
+      margin: 0 0 3px;
+      font-size: 9.1pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #0f172a;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 1.5px;
+    }
+    p {
+      margin: 0 0 3px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .item-title {
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .item-sub {
+      font-style: italic;
+      color: #4b5563;
+      font-size: 8.7pt;
+      margin-bottom: 2px;
+    }
+    .right {
+      font-size: 8.4pt;
+      color: #4b5563;
+      white-space: nowrap;
+      text-align: right;
+    }
+    .skills-table p {
+      margin: 0 0 2.5px;
+    }
+    .skills-table strong {
+      color: #0f172a;
+    }
+    .item {
+      margin-bottom: 4.5px;
+    }
+    .item:last-child {
+      margin-bottom: 0;
+    }
+    .repo {
+      font-size: 8.2pt;
+      margin-bottom: 1.5px;
+      color: #374151;
+    }
+    .repo a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+    ul {
+      margin: 1.5px 0 0;
+      padding-left: 16px;
+    }
+    li {
+      margin-bottom: 1.5px;
+    }
+    li:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DAKSH DHAWAN</h1>
+    <div class="role">DevOps &amp; Cloud Engineering Intern</div>
+    <div class="contact">
+      Ambala, Mohali, India
+      <span class="sep">|</span>
+      <a href="mailto:dhawandaksh497@gmail.com">dhawandaksh497@gmail.com</a>
+      <span class="sep">|</span>
+      <a href="https://linkedin.com/in/daksh-dhawan">linkedin.com/in/daksh-dhawan</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/daksh-dhawan-an">github.com/daksh-dhawan-an</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>
+      Third-year B.Tech Electronics &amp; Computer Engineering student (Class of 2028) with hands-on experience in AWS cloud
+      administration, Linux, Docker, Kubernetes, Go, and CI/CD automation. Completed an AWS Cloud Internship at ThinkNEXT
+      Technologies and built automated deployment pipelines, Linux system monitoring tools, and a containerized Go observability
+      dashboard. Seeking a DevOps, Cloud Engineering, or SRE internship to contribute to reliable infrastructure and production
+      workflows.
+    </p>
+  </section>
+
+  <section class="skills-table">
+    <h2>Technical Skills</h2>
+    <p><strong>Cloud &amp; Infrastructure:</strong> AWS (EC2, S3, IAM, VPC, CodeBuild, CloudFront), Linux (Ubuntu, Debian), Computer Networking</p>
+    <p><strong>Containers &amp; Orchestration:</strong> Docker (Multi-Stage &amp; Distroless Builds), Kubernetes (Deployments, Services, Ingress, HPA), Helm</p>
+    <p><strong>CI/CD &amp; Version Control:</strong> Git, GitHub, GitHub Actions, Jenkins, Automated CI/CD Pipelines</p>
+    <p><strong>Monitoring, Security &amp; IaC:</strong> Prometheus, Grafana, Terraform, SSE Telemetry, Health Probes, Non-Root Container Hardening</p>
+    <p><strong>Programming &amp; Scripting:</strong> Go (net/http, html/template), C++, Python, Bash / Shell Scripting, C (basics), REST APIs, OOP, DSA</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="item">
+      <div class="row">
+        <span class="item-title">AWS Cloud Intern - ThinkNEXT Technologies Private Limited</span>
+        <span class="right">June 2026 (1 Month)</span>
+      </div>
+      <div class="item-sub">Mohali, Punjab, India</div>
+      <ul>
+        <li>Completed hands-on AWS cloud administration training across core compute, storage, VPC networking, and IAM security services.</li>
+        <li>Provisioned and configured Amazon EC2 instances, Amazon S3 buckets, IAM roles/policies, and CloudFront CDN distributions.</li>
+        <li>Diagnosed and resolved cloud deployment and server configuration issues using Linux administration and networking fundamentals.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <div class="row">
+        <span class="item-title">Live DevOps Portfolio &amp; Real-Time Infra Dashboard</span>
+        <span class="right">Go, Docker, Kubernetes, Helm, Prometheus, GitHub Actions</span>
+      </div>
+      <div class="repo">GitHub Repository: <a href="https://github.com/daksh-dhawan-an/devops-practice">github.com/daksh-dhawan-an/devops-practice</a></div>
+      <ul>
+        <li>Engineered a production-structured Go (net/http, html/template) service exposing 9 HTTP/SSE routes, 128-sample P95 latency tracking, a 20-entry access-log ring buffer, /healthz, /readyz, and Prometheus /metrics.</li>
+        <li>Packaged into a 2-stage distroless/static-debian12:nonroot (UID 65532) Docker image with strict CSP headers, graceful SIGTERM draining, and 10 Go unit tests across 3 packages.</li>
+        <li>Authored 5 Kubernetes manifests (Deployment, ConfigMap, Service, NGINX Ingress, 2-6 replica HPA at 70% CPU), a 6-template Helm chart, and a 3-job GitHub Actions CI/CD workflow.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="row">
+        <span class="item-title">Automated Static Website Hosting CI/CD Pipeline</span>
+        <span class="right">AWS, GitHub, CodeBuild, S3, CloudFront, Linux</span>
+      </div>
+      <ul>
+        <li>Architected an automated CI/CD pipeline integrating GitHub with AWS CodeBuild, Amazon S3, and CloudFront for zero-manual static website deployments.</li>
+        <li>Standardized GitHub branching workflows and commit conventions in a Linux environment to trigger repeatable build-and-sync releases.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="row">
+        <span class="item-title">Linux System Resource Monitor</span>
+        <span class="right">C++, Bash Scripting, Linux</span>
+      </div>
+      <ul>
+        <li>Built a lightweight CLI monitoring tool in C++ and Bash to track real-time Linux CPU, memory, and process utilization.</li>
+        <li>Parsed live kernel and process metrics directly from Linux /proc system files to accelerate server diagnostics.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row">
+      <span class="item-title">B.Tech in Electronics &amp; Computer Engineering - Chandigarh Group of Colleges (CGC), Landran</span>
+      <span class="right">2024 - 2028</span>
+    </div>
+    <div class="row">
+      <span class="item-title">Intermediate (CBSE) - P.K.R. Jain Public School, Ambala (65%)</span>
+      <span class="right">2024</span>
+    </div>
+    <div class="row">
+      <span class="item-title">Matriculation (CBSE) - P.K.R. Jain Public School, Ambala (75%)</span>
+      <span class="right">2022</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>AWS Academy Graduate - Cloud Operations (Training Badge, 2025) &amp; AWS Cloud Security Certificate (2026)</li>
+      <li>DevOps Foundations &amp; DevOps Foundations: DevSecOps</li>
+      <li>Git &amp; GitHub Complete / Practical GitHub Project Management (2026) &amp; Linux for Beginners (2026)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Achievements &amp; Leadership</h2>
+    <ul>
+      <li><strong>Eureka 2026 (2nd Prize):</strong> Contributed to building Kira, a women's safety application.</li>
+      <li><strong>Smart India Hackathon (SIH) 2025 (Team Leader):</strong> Led a 6-member team developing Vanboli (tribal language software), advancing to Round 3.</li>
+    </ul>
+  </section>
+</body>
+</html>
